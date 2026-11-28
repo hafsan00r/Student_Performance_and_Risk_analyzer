@@ -125,6 +125,7 @@ These visualizations help identify patterns that are not immediately obvious fro
 
 ## Project Structure
 
+```text
 Student-Performance-Risk-Analysis/
 │
 ├── data/
@@ -138,6 +139,7 @@ Student-Performance-Risk-Analysis/
 │
 ├── README.md
 └── requirements.txt
+```
 
 ## Key Skills Demonstrated
 
